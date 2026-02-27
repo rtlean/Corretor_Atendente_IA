@@ -1,0 +1,16 @@
+# n8n exports
+workflows/workflow.full.json
+
+# env
+.env
+.env.*
+!.env.example
+
+# node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# docker volumes (local)
+**/data/

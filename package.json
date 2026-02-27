@@ -1,0 +1,9 @@
+{
+  "name": "n8n-corretor-ia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Workflow n8n (Corretor IA) com Evolution API, Supabase, Redis e OpenAI",
+  "scripts": {
+    "sanitize": "node scripts/sanitize-workflow.js workflows/workflow.full.json workflows/workflow.sanitized.json"
+  }
+}
